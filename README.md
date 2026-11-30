@@ -1,4 +1,4 @@
-# Hi, I'm Kurians 👋
+# Hi, I'm Kurians :)
 
 Second-year **Management Science & Information Systems Studies (MSISS)** student at **Trinity College Dublin**, focused on **quantitative analytics, data science and financial markets**.
 
